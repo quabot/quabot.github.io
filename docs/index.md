@@ -4,6 +4,10 @@ sidebar_position: 1
 
 # Welcome to QuaBot
 
+:::info v9 update released
+A major update has just been released. The wiki is currently very outdated.
+:::
+
 > Need help getting started? [Visit the Getting Started page!](./getting-started.md) This page explains how to invite QuaBot.
 
 Welcome to the QuaBot wiki, this wiki is created to help you use QuaBot and explain it's features.
