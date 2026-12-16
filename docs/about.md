@@ -4,16 +4,18 @@ sidebar_position: 2
 
 # About QuaBot
 
-### Who are we?
-We are a team of developers that are working on providing the best Discord bot for your server. Our goal is to create a single bot that handles all your server needs, whether it's suggestions, tickets, moderation, or more. QuaBot was born out of the need to combine multiple functionalities into one powerful bot, reducing the need for multiple bots.
+QuaBot is built and run by a small team led by one developer, with one goal: a single bot that handles everything a server needs, so you don't have to juggle a dozen bots with a dozen dashboards.
 
-We are currently a small but passionate team, continuously improving QuaBot and adding new features based on user feedback. We are always looking for ways to make the bot better and more useful for you. If you have any suggestions, feel free to join our [Discord server](https://discord.quabot.net) and share your thoughts with us.
+## What QuaBot does
 
-### What does QuaBot do?
-QuaBot covers everything a Discord server need, from suggestions and tickets to levels and more. You can find a full list of modules [here](/docs/category/modules). QuaBot is fully customizable, allowing you to enable/disable individual modules, adjust settings, and customize responses. We offer many features for free that other bots often charge for, and we do not plan to put existing features behind paywalls.
+QuaBot covers moderation, security, support and community features in one bot: cases and automatic punishments, auto moderation and join guards, verification, tickets and applications, levels, giveaways, suggestions, logs and more. Every module is optional and configured from the [dashboard](https://quabot.net/dashboard). See the [module overview](./index.md#modules) for the full list.
 
-With exciting features planned for the future, we're thrilled to have you on board. So what are you waiting for? [Invite QuaBot to your server](https://invite.quabot.net) and start using it today!
+Almost everything is free. [Premium](./premium.md) raises limits and adds a few extras for servers that want more, and it pays for the servers that keep QuaBot running.
 
-<br />
+## Releases
 
-If you're new to QuaBot and unsure where to start, check out our [getting started](/docs/getting-started) page. And if you have any questions, feel free to join our [Discord server](https://discord.quabot.net). We're always here to help!
+What changed in each version is posted under [Releases](/blog). Version 9 rebuilt QuaBot from the ground up: a new dashboard, new moderation, verification, appeals, reports and channels modules, and faster, more reliable everything.
+
+## Get in touch
+
+Questions, feedback or ideas? Join the [support server](https://discord.quabot.net) and talk to the team directly.

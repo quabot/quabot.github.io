@@ -4,96 +4,224 @@ sidebar_position: 4
 
 # Commands
 
-QuaBot uses slash commands. No more struggling with `!kick @user` and then getting 38 different errors each time. Just type `/` and see all the commands that you can use, with the required options ready to use. On this page you will find the full list of commands and some information about enabling/disabling certain commands.
+Every QuaBot command, grouped by module. `<option>` is required, `[option]` is optional.
 
-![Commands List](./img/Commands-List.png)
-
-## Disabling or restricting certain commands
-
-There are a couple of ways to restrict commands. You can use [the QuaBot Commands Page](./getting-started.md#commands-page) to completely disbable certain commands for everyone, including administrators. You can also [change the permissions](./permissions.md) to disable commands for a few roles or users
-
-## Commands overview
-
-:::note
-This list of commands is incomplete. You can find a full list of commands by using the `help` command.
+:::tip
+Commands can be switched off per server on the dashboard's **Commands** page, and limited to roles and channels. See [Who can use commands](./permissions.md#who-can-use-commands).
 :::
 
-| Command                      | Options                                     | Description                                         |
-| ---------------------------- | ------------------------------------------- | --------------------------------------------------- |
-| /8ball                       | question                                    | Ask a question to the magic 8ball.                  |
-| /about                       | –                                           | Get information about QuaBot.                       |
-| /avatar server               | –                                           | Get the server's avatar.                            |
-| /avatar user                 | user                                        | Get your or another user's avatar.                  |
-| /ban                         | user, reason, delete_message_days, duration | Ban a member from the server.                       |
-| /cases clear                 | user                                        | Clear all moderation cases for a user.              |
-| /cases delete                | case-id                                     | Delete a moderation case.                           |
-| /cases edit                  | case-id                                     | Edit a moderation case.                             |
-| /cases list                  | user, user-id, type, moderator, active      | List all moderation cases (with filtering options). |
-| /cases revoke                | case-id                                     | Revoke a moderation case.                           |
-| /cases user                  | user                                        | List all moderation cases for a specific user.      |
-| /cases view                  | case-id                                     | View a moderation case.                             |
-| /clear                       | amount                                      | Clear messages from a channel.                      |
-| /coinflip                    | –                                           | Flip a coin.                                        |
-| /dashboard                   | –                                           | Get a link to the QuaBot dashboard.                 |
-| /giveaway create             | prize, winners, duration, channel           | Create a giveaway.                                  |
-| /giveaway end                | giveaway_id                                 | End a giveaway.                                     |
-| /giveaway list               | –                                           | List all active giveaways.                          |
-| /giveaway reroll             | giveaway_id                                 | Reroll a giveaway.                                  |
-| /help                        | module                                      | Get a list of QuaBot commands.                      |
-| /info bot                    | –                                           | Displays information about QuaBot.                  |
-| /info server                 | –                                           | Displays information about the server.              |
-| /info user                   | user                                        | Displays information about you or another user.     |
-| /invite                      | –                                           | Invite QuaBot to your server.                       |
-| /kick                        | user, reason                                | Kick a member from the server.                      |
-| /lockdown channel            | channel, duration, reason                   | Lockdown a channel.                                 |
-| /lockdown server             | duration, reason                            | Lockdown the entire server.                         |
-| /members                     | –                                           | Get the server's member count.                      |
-| /ping                        | –                                           | Get the bot's latency.                              |
-| /premium                     | –                                           | Get information about QuaBot Premium.               |
-| /rps                         | –                                           | Play Rock Paper Scissors.                           |
-| /softban                     | user, delete_message_days, reason           | Ban and instantly unban to delete messages.         |
-| /softlock channel            | channel, slowmode, duration, reason         | Softlock a channel.                                 |
-| /softlock server             | slowmode, duration, reason                  | Softlock the entire server.                         |
-| /suggestion approve          | suggestion_id, message_id, reason           | Approve a suggestion.                               |
-| /suggestion blacklist-add    | user, reason                                | Blacklist a user from suggestions.                  |
-| /suggestion blacklist-remove | user                                        | Remove a user from the suggestion blacklist.        |
-| /suggestion create           | –                                           | Create a suggestion.                                |
-| /suggestion delete           | suggestion_id, message_id, reason           | Delete a suggestion.                                |
-| /suggestion deny             | suggestion_id, message_id, reason           | Deny a suggestion.                                  |
-| /suggestion downvotes        | suggestion_id, message_id                   | View all downvotes (premium only).                  |
-| /suggestion queue            | –                                           | Review the suggestion queue.                        |
-| /suggestion upvotes          | suggestion_id, message_id                   | View all upvotes (premium only).                    |
-| /support                     | –                                           | Get help and support for QuaBot.                    |
-| /timeout                     | user, duration, reason                      | Timeout a member.                                   |
-| /unban                       | user-id, reason                             | Unban a user.                                       |
-| /unlock channel              | channel                                     | Unlock a locked channel.                            |
-| /unlock server               | –                                           | Unlock the entire server.                           |
-| /untimeout                   | user, reason                                | Remove a timeout.                                   |
-| /voice deafen                | user                                        | Deafen a user in voice channels.                    |
-| /voice kick                  | user                                        | Kick a user from a voice channel.                   |
-| /voice move                  | user, channel                               | Move a user to another voice channel.               |
-| /voice move-all              | channel                                     | Move all users to another voice channel.            |
-| /voice move-current-channel  | channel                                     | Move everyone from your current channel.            |
-| /voice mute                  | user                                        | Mute a user in voice channels.                      |
-| /vote                        | –                                           | Vote for QuaBot.                                    |
-| /warn                        | user, reason, duration                      | Warn a member in the server.                        |
-| /ticket add                  | user                                        | Add a user to a ticket.                             |
-| /ticket add-role             | role                                        | Add a role to a ticket (staff only).                |
-| /ticket claim                | –                                           | Claim a ticket.                                     |
-| /ticket close                | –                                           | Close a ticket.                                     |
-| /ticket close-request        | –                                           | Send a close request to the ticket owner.           |
-| /ticket create               | –                                           | Create a ticket.                                    |
-| /ticket delete               | –                                           | Delete a ticket.                                    |
-| /ticket escalate             | –                                           | Escalate a ticket to another panel (staff only).    |
-| /ticket feedback             | –                                           | View ticket feedback statistics.                    |
-| /ticket info                 | ticket                                      | Get information about a ticket.                     |
-| /ticket remove               | user                                        | Remove a user from a ticket.                        |
-| /ticket remove-role          | role                                        | Remove a role from a ticket (staff only).           |
-| /ticket rename               | name                                        | Rename a ticket (staff only).                       |
-| /ticket reopen               | –                                           | Reopen a ticket.                                    |
-| /ticket setup                | –                                           | Setup the tickets module.                           |
-| /ticket stats                | ticket                                      | Get various statistics about a ticket.              |
-| /ticket topic                | topic                                       | Change the ticket topic.                            |
-| /ticket transcript           | ticket                                      | Generate a transcript of a ticket.                  |
-| /ticket transfer             | –                                           | Transfer a ticket to another panel (staff only).    |
-| /ticket unclaim              | –                                           | Unclaim a ticket.                                   |
+## Moderation
+
+| Command | Description |
+| --- | --- |
+| `/ban <user> [reason] [duration] [delete_messages]` | Ban a user, also works for users that are not in the server. |
+| `/ban-id <user_id> [reason] [duration] [delete_messages]` | Ban a user by their ID, for users that are not in the server. |
+| `/cases archive <case>` | Archive a closed case (hidden from the user). |
+| `/cases clear <user>` | Close and delete all cases of a user. |
+| `/cases close <case> [reason]` | Close a case and end its punishment (unban, unmute, remove warning). |
+| `/cases delete <case>` | Close and delete a case. It is no longer visible to anyone. |
+| `/cases edit <case>` | Add or edit notes, files and proof messages on a case. |
+| `/cases list [user] [moderator] [type] [state]` | List cases, filter by user, moderator, type and state. |
+| `/cases view <case>` | View a case. |
+| `/kick <user> [reason]` | Kick a member from the server. |
+| `/lockdown channel [channel] [duration] [reason]` | Lock one channel. |
+| `/lockdown end [lockdown]` | Unlock a channel, or end a server lockdown. |
+| `/lockdown list` | Show the active lockdowns. |
+| `/lockdown server [duration] [reason]` | Lock every public channel, except the ignored ones. |
+| `/mute <user> [duration] [reason]` | Mute (timeout) a member. |
+| `/purge <amount> [user] [contains] [bots]` | Delete recent messages in this channel. |
+| `/report message` | Report a message (by link) to this server's staff. |
+| `/report user <user>` | Report a member to this server's staff. |
+| `/slowmode <delay> [channel]` | Set or remove slowmode in a channel. |
+| `/softban <user> [reason] [delete_messages]` | Ban and immediately unban a member to delete their recent messages. |
+| `/unban <user> [reason]` | Unban a user and close their open cases. |
+| `/unmute <user> [reason]` | Unmute a member and close their mute cases. |
+| `/unwarn <user> [case] [reason]` | Remove a warning from a member. |
+| `/warn <user> [reason] [duration]` | Warn a member in the server. |
+
+## Management
+
+| Command | Description |
+| --- | --- |
+| `/channel clone [channel] [name]` | Create a copy of a channel with the same settings and permissions. |
+| `/channel create <name> [type] [category] [private]` | Create a channel. |
+| `/channel delete <channel>` | Delete a channel (asks for confirmation). |
+| `/channel nsfw <enabled> [channel]` | Mark a channel as age-restricted or not. |
+| `/channel rename <name> [channel]` | Rename a channel. |
+| `/channel topic [topic] [channel]` | Set or clear the channel topic. |
+| `/role add <user> <role>` | Add a role to a user. |
+| `/role all <role> <action>` | Give all users a role. |
+| `/role color <role> <color>` | Set the color of a role. |
+| `/role create <name> [mentionable] [color]` | Create a role. |
+| `/role list` | List all roles in the server. |
+| `/role remove <user> <role>` | Remove a role from a user. |
+| `/verification approve <user>` | Verify a member manually. |
+| `/verification panel [channel]` | Send (or move) the verification panel. |
+| `/verification reset <user>` | Remove a member's verification so they have to verify again. |
+| `/verification stats` | Verification statistics for this server. |
+| `/voice create <name> [category] [user_limit]` | Create a voice channel. |
+| `/voice deafen <user> [deafen]` | Server deafen or undeafen a member. |
+| `/voice delete <channel>` | Delete a voice channel. |
+| `/voice kick <user>` | Disconnect a member from voice. |
+| `/voice move <user> <channel>` | Move a member to another voice channel. |
+| `/voice move-all <from> <to>` | Move everyone from one voice channel to another. |
+| `/voice move-here <to>` | Move everyone in your current voice channel to another voice channel. |
+
+## Tickets
+
+| Command | Description |
+| --- | --- |
+| `/ticket add <user>` | Add a user to a ticket. |
+| `/ticket add-role <role>` | Add a role to a ticket (staff only). |
+| `/ticket claim` | Claim a ticket. |
+| `/ticket close` | Close a ticket. |
+| `/ticket close-request` | Send a request to the ticket owner to close the ticket. |
+| `/ticket create` | Create a ticket. |
+| `/ticket delete` | Delete a ticket. |
+| `/ticket escalate` | Escalate a ticket to another panel (staff only). |
+| `/ticket feedback` | View ticket feedback statistics. |
+| `/ticket form-answers [ticket]` | Get the answers to a ticket creation form (if available). |
+| `/ticket info [ticket]` | Get information about a ticket. |
+| `/ticket remove <user>` | Remove a user from a ticket. |
+| `/ticket remove-role <role>` | Remove a role from a ticket (staff only). |
+| `/ticket rename <name>` | Rename a ticket (staff only). |
+| `/ticket reopen` | Reopen a ticket. |
+| `/ticket setup` | Setup the tickets module. |
+| `/ticket stats [ticket]` | Get various statistics about a ticket. |
+| `/ticket topic <topic>` | Change the ticket topic. |
+| `/ticket transcript [ticket]` | Generate a transcript of a ticket. |
+| `/ticket transfer` | Transfer a ticket to another panel (staff only). |
+| `/ticket unclaim` | Un-claim a ticket. |
+
+## Applications
+
+| Command | Description |
+| --- | --- |
+| `/applications answers [form-id] [user] [answer-id]` | View the answers of an application form that need to be reviewed. |
+| `/applications approve <answer-id>` | Approve an application answer. |
+| `/applications configure` | Configure an existing application form. |
+| `/applications deny <answer-id>` | Deny an application answer. |
+| `/applications list` | List all application forms. |
+| `/applications statistics <form>` | View various statistics for an application form. |
+| `/apply <application>` | Apply to an application form. |
+
+## Suggestions
+
+| Command | Description |
+| --- | --- |
+| `/suggestion approve [suggestion_id] [message_id] [message_link] [reason]` | Approve a suggestion. |
+| `/suggestion blacklist-add <user> [reason]` | Add a user to the suggestion blacklist. |
+| `/suggestion blacklist-remove <user> [reason]` | Remove a user from the suggestion blacklist. |
+| `/suggestion create` | Create a suggestion |
+| `/suggestion delete [suggestion_id] [message_id] [message_link] [reason]` | Delete a suggestion. |
+| `/suggestion deny [suggestion_id] [message_id] [message_link] [reason]` | Deny a suggestion. |
+| `/suggestion downvotes [suggestion_id] [message_id] [message_link]` | View all the downvotes for a suggestion (premium only). |
+| `/suggestion queue` | Review the suggestion queue. |
+| `/suggestion setup` | Setup the suggestions module. |
+| `/suggestion upvotes [suggestion_id] [message_id] [message_link]` | View all the upvotes for a suggestion (premium only). |
+
+## Giveaways
+
+| Command | Description |
+| --- | --- |
+| `/giveaway create` | Create a giveaway. |
+| `/giveaway delete <giveaway_id>` | Delete a giveaway |
+| `/giveaway edit <giveaway_id>` | Edit a giveaway. |
+| `/giveaway end <giveaway_id>` | End a giveaway. |
+| `/giveaway list` | List all active giveaways in the server. |
+| `/giveaway reroll <giveaway_id>` | Reroll a giveaway. |
+
+## Levels
+
+| Command | Description |
+| --- | --- |
+| `/leaderboard [period]` | View the levels leaderboard for this server. |
+| `/level configure` | Easily configure and set up levels using our dashboard. |
+| `/level reset <user>` | Reset a user's level progress. (Staff Only) |
+| `/level set <user> <xp>` | Set a user's level progress. (Staff Only) |
+| `/rank [user]` | View your XP & level progress. |
+
+## Reaction roles
+
+| Command | Description |
+| --- | --- |
+| `/reaction-roles create` | Create a reaction role. |
+| `/reaction-roles list` | List all reaction roles. |
+| `/reaction-roles setup` | Setup reaction roles. |
+
+## Counting
+
+| Command | Description |
+| --- | --- |
+| `/counting blacklist <user> <action>` | Blacklist a user from the counting system. |
+| `/counting leaderboard` | View the counting leaderboard |
+| `/counting set-channel [channel]` | Set the counting channel. |
+| `/counting stats-server` | View the server's counting statistics. |
+| `/counting stats-user [user]` | View a user's counting statistics. |
+
+## AI
+
+| Command | Description |
+| --- | --- |
+| `/ai ask <question>` | Ask the AI a question. |
+| `/ai compliment [user]` | Compliment someone. |
+| `/ai explain <topic>` | Explain something simply using AI. |
+| `/ai instruction <instruction>` | Set the AI system instruction. |
+| `/ai joke` | Tell a joke. |
+| `/ai limit` | View the server's AI usage limits. |
+| `/ai personality <preset>` | Set the AI personality. |
+| `/ai roast [user]` | Roast someone. |
+| `/ai tldr` | Summarize the last few messages in this channel. |
+| `/ai toggle <enabled>` | Enable or disable the AI functionality for this server. (Admin only) |
+| `/ai translate <text> <language>` | Translate text to another language using AI. |
+
+## Info
+
+| Command | Description |
+| --- | --- |
+| `/about` | Get information about QuaBot. |
+| `/configure` | Configure QuaBot. |
+| `/dashboard` | Get the link to the QuaBot dashboard. |
+| `/help [module]` | Get information and support for QuaBot. |
+| `/info bot` | Displays information about QuaBot. |
+| `/info server` | Displays information about the server. |
+| `/info user [user]` | Displays information about a user. |
+| `/invite` | Invite QuaBot to your server. |
+| `/premium` | Get information about QuaBot Premium. |
+| `/setup` | Configure QuaBot. |
+| `/support` | Get help and support for QuaBot. |
+| `/vote` | Vote for QuaBot |
+
+## Utility
+
+| Command | Description |
+| --- | --- |
+| `/ascii <text> [font]` | Turn text into ASCII art. |
+| `/avatar server` | Get the server's avatar. |
+| `/avatar user [user]` | Get your or another user's avatar. |
+| `/banner [user]` | Get a user's banner. |
+| `/bug-report <description>` | Report a bug or issue to the developers. |
+| `/members` | Get the server's member count. |
+| `/report-quabot <type>` | Report a message or this server to the QuaBot team (abuse, scams, illegal content). |
+| `/roll [sides] [rolls]` | Roll one or more dice. |
+| `/weather <city> [units]` | Get the current weather for a city. |
+
+## Fun
+
+| Command | Description |
+| --- | --- |
+| `/8ball <question>` | Ask a question to the magic 8ball. |
+| `/coinflip` | Flip a coin. |
+| `/rps` | Play Rock Paper Scissors. |
+
+## Right-click (context menu)
+
+| Command | Description |
+| --- | --- |
+| **Moderate Message** | Right-click a message → Apps → Moderate Message |
+| **Moderate User** | Right-click a user → Apps → Moderate User |
+| **Report Message** | Right-click a message → Apps → Report Message |
+| **Report User** | Right-click a user → Apps → Report User |
+| **Report to QuaBot** | Right-click a message → Apps → Report to QuaBot |
+
+_144 commands. Generated from the bot's command list._

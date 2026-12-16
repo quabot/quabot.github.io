@@ -1,83 +1,64 @@
 ---
 sidebar_position: 6
-title: Premium
-hide_title: true
 ---
 
-<h1
-  style={{
-    background: "linear-gradient(90deg, #3d64bb, #ad635f)",
-    WebkitBackgroundClip: "text",
-    WebkitTextFillColor: "transparent",
-    display: "inline-block",
-    fontWeight: 800
-  }}
->
-  Premium
-</h1>
+# Premium
 
-QuaBot Premium is an optional upgrade that enhances your server with powerful customization options, increased limits, and premium‑only features — all while directly supporting the continued development and hosting of QuaBot. Premium is now purchased directly through Discord’s built‑in payment system, making subscribing simple and secure.
+QuaBot is free, and almost every feature is available without paying. Premium raises the limits, adds a few extras and keeps QuaBot online.
 
-## Why go Premium?
+Premium is **per server** and costs **$1.99 per month**; prices can differ per region. Buy it from [quabot.net/premium](https://quabot.net/premium) or with `/premium`. It's billed through Discord.
 
-QuaBot Premium unlocks various features and customization options for your server — including removing QuaBot branding, increasing module limits, advanced moderation functionality, and early access to new features.
+## What Premium adds
 
-Premium not only upgrades your server, but also supports ongoing development, hosting, and improvements for all users.
+| Feature | Free | Premium |
+| --- | --- | --- |
+| **Branding** | | |
+| Bot color and nickname | ✅ | ✅ |
+| QuaBot's avatar, banner, display name and bio in your server | ❌ | ✅ |
+| **Moderation and security** | | |
+| [Moderation rules](./modules/moderation.md#moderation-rules) | 3 | 25 |
+| Custom DM messages for punishments | ❌ | ✅ |
+| [Appeal](./modules/appeals.md) questions | 2 | 5 |
+| [Report](./modules/reports.md) reasons | 5 | 24 |
+| [Join guards](./modules/automod.md#join-guards) | 2 | 10 |
+| Custom verification panel | ❌ | ✅ |
+| Kick unverified members | ❌ | ✅ |
+| **Community** | | |
+| [Ticket](./modules/tickets.md) panels | 4 | 25 |
+| [Application](./modules/applications.md) forms | 3 | 10 |
+| Questions per application form | 10 | 100 |
+| Application panels | 5 | 50 |
+| File uploads and answer checks in applications | ❌ | ✅ |
+| See who voted on [suggestions](./modules/suggestion.md) | ❌ | ✅ |
+| [Starboards](./modules/starboard.md) | 2 | 25 |
+| **Roles and channels** | | |
+| Temporary [reaction roles](./modules/reaction-roles.md) | ❌ | ✅ |
+| Buttons per reaction role message | 5 | 25 |
+| Select menu options per reaction role message | 15 | 25 |
+| Reactions per reaction role message | 10 | 20 |
+| [Role links](./modules/role-links.md) | 10 | 100 |
+| [Auto purge and auto delete](./modules/auto-clean.md) channels | 3 | 50 |
+| [Statistic channels](./modules/statistic-channels.md) | 5 | 15 |
+| Statistic channel update interval | 30 minutes | 10 minutes |
+| **AI** | | |
+| [AI chatbot](./modules/ai.md) | ✅ | ✅ |
+| Monthly AI tokens | 250,000 | 37,500,000 |
+| Conversation context | 10 messages | 50 messages |
+| Response length | 500 characters | 2,000 characters |
+| Only reply in chosen channels | ❌ | ✅ |
+| **Other** | | |
+| Early access to new features | ❌ | ✅ |
 
-## Premium Features
+## Frequently asked questions
 
-> This table includes QuaBot AI. QuaBot AI is a separate subscription that enhances your experience with advanced AI features, but does not give the premium perks. More info can be found [here](https://quabot.net/ai).
+### What happens when Premium ends?
 
-| Feature                                 | Free                 | Premium              | AI          |
-| --------------------------------------- | -------------------- | -------------------- | ----------- |
-| Bot Branding                            | Embed color          | Fully Customizable   |             |
-| Embed Footers                           | Locked               | Customizable         |             |
-| AI Chatbot **NEW!**                     | ✅                   | ✅                   | ✅          |
-| AI Custom Instructions **NEW!**         | ❌                   | ✅                   | ✅          |
-| AI Commands **NEW!**                    | ❌                   | ❌                   | ✅          |
-| AI Conversation Context **NEW!**        | 10 messages          | 15 messages          | 20 messages |
-| AI Monthly Token Limit **NEW!**         | 100,000              | 1,000,000            | 37,500,000  |
-| View Suggestion Votes                   | ❌                   | ✅                   |             |
-| Unverified User Auto-Kick               | ❌                   | ✅                   |             |
-| Max Moderation Rules                    | 5                    | 20                   |             |
-| Max Statistic Channels **NEW!**         | 5                    | 15                   |             |
-| Statistic Channel Update Interval       | 30 minutes or higher | 10 minutes or higher |             |
-| Starboards                              | 2                    | 25                   |             |
-| Reaction Roles                          | 3                    | 50                   |             |
-| Temporary Reaction Roles **NEW!**       | ❌                   | ✅                   |             |
-| Max RR Buttons per Message **NEW!**     | 5                    | 25                   |             |
-| Max RR Options per Select Menu **NEW!** | 15                   | 25                   |             |
-| Max RR Reactions per Message **NEW!**   | 10                   | 20                   |             |
-| Auto Delete / Auto Purge Rules          | 3                    | 50                   |             |
-| Linked Role Limit                       | 10                   | 100                  |             |
-| Beta Features                           | No Access            | Early Access         |             |
+Nothing is deleted. Anything above the free limits, like extra moderation rules or ticket panels, is paused: the first ones (in the order they're listed on the dashboard) keep working, the rest stop until Premium is active again. You can still edit them, but you can't add more until you're back under the free limit.
 
-We're always adding additional features - keeping Free servers and Premium servers balanced in feature quality.
+### Is Premium per server or per user?
 
-## Frequently Asked Questions
+Per server. Every server that should have Premium needs its own subscription.
 
-### How do I subscribe?
+### Can I cancel?
 
-You can subscribe directly inside Discord through the QuaBot Store integration. Payments are securely processed by Discord. You can purchase it [here](https://discord.com/discovery/applications/1410349992794787850/store/1437901507809775829).
-
-### How do I cancel my subscription?
-
-You can manage or cancel your subscription at any time in Discord under **User Settings → Subscriptions**. Cancelling will keep your Premium active until the end of the billing cycle.
-
-### Is Premium per server?
-
-You purchase a premium subscription for each individual server.
-
-### Can I transfer an active subscription?
-
-No. Staff cannot assist with this either.
-
-### Who can manage Premium?
-
-The subscriptions you started can be managed under **User Settings → Subscriptions**.
-
-### Having issues?
-
-If you experience problems with Premium activation or the Discord payment flow, feel free to contact us via our [support server](https://discord.quabot.net) or by [email](mailto:premium@quabot.net).
-
-View our Terms of Service and Privacy Policy on our [website](https://quabot.net/policies). By subscribing to QuaBot Premium you agree to these terms.
+Yes, any time, from Discord's subscription settings. Premium stays active until the end of the period you paid for.

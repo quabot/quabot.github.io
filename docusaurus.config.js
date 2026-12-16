@@ -79,6 +79,23 @@ const config = {
     },
   ],
 
+  plugins: [
+    [
+      "@docusaurus/plugin-client-redirects",
+      {
+        redirects: [
+          { from: "/components", to: "/docs/embed-builder" },
+          { from: "/docs/modules/auto-delete-messages", to: "/docs/modules/auto-clean" },
+          { from: "/docs/modules/auto-purge", to: "/docs/modules/auto-clean" },
+          { from: "/docs/modules/linked-roles", to: "/docs/modules/role-links" },
+          { from: "/docs/security/security-overview", to: "/docs/modules/automod" },
+          { from: "/docs/security/suspicious-joins-and-accounts", to: "/docs/modules/automod" },
+          { from: "/docs/security/statistics", to: "/docs/statistics" },
+        ],
+      },
+    ],
+  ],
+
   presets: [
     [
       "classic",
