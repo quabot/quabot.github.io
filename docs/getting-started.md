@@ -37,6 +37,10 @@ Most servers start with these:
 
 Each module has an on/off switch at the top of its page. A module only works when it's switched on.
 
+:::tip Prefer Discord?
+Set up the common modules without leaving Discord: `/setup welcome`, `/setup levels`, `/setup logs`, `/setup auto-roles`, `/setup boost` and `/setup starboard`. Each one switches the module on and sets the channel or role. See [Setup commands](./commands.md#setup).
+:::
+
 ## Useful commands
 
 - `/help` shows what QuaBot can do and links to the right pages.
