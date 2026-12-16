@@ -160,7 +160,7 @@ const config = {
             position: "left",
           },
           {
-            to: "https://quabot.net/support",
+            to: "https://discord.quabot.net",
             label: "Support",
             position: "left",
           },
