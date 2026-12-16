@@ -10,6 +10,20 @@ Every QuaBot command, grouped by module. `<option>` is required, `[option]` is o
 Commands can be switched off per server on the dashboard's **Commands** page, and limited to roles and channels. See [Who can use commands](./permissions.md#who-can-use-commands).
 :::
 
+## Setup
+
+Quick setup from Discord: each command turns a module on with the essentials. Needs **Manage Server**. Everything else is on the dashboard.
+
+| Command | Description |
+| --- | --- |
+| `/setup dashboard` | Links to the dashboard, wiki and support server. |
+| `/setup welcome <channel> [leave] [dm]` | Send a message when members join (and leave). |
+| `/setup levels [channel]` | Turn on levels and level-up messages. |
+| `/setup boost <channel> [role]` | Thank members who boost the server. |
+| `/setup logs <channel>` | Log server events (deleted messages, joins, bans, ...) to a channel. |
+| `/setup starboard <channel> [emoji] [stars]` | Repost messages that get enough reactions. |
+| `/setup auto-roles <role> [bot-role]` | Give roles to new members automatically. |
+
 ## Moderation
 
 | Command | Description |
@@ -188,7 +202,6 @@ Commands can be switched off per server on the dashboard's **Commands** page, an
 | `/info user [user]` | Displays information about a user. |
 | `/invite` | Invite QuaBot to your server. |
 | `/premium` | Get information about QuaBot Premium. |
-| `/setup` | Configure QuaBot. |
 | `/support` | Get help and support for QuaBot. |
 | `/vote` | Vote for QuaBot |
 
