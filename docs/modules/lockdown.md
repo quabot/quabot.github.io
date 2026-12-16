@@ -1,83 +1,37 @@
 # Lockdown
 
-Lock or slow down channels to keep your server safe during raids or disruptions.
+Lockdown locks one channel or your whole server in one command, for example during a raid, and restores everything exactly as it was when you unlock.
 
-## Overview
+## Commands
 
-Imagine this; thousands of users joining your server. All of them bots. Spamming the channels, pinging everyone and making chaos. No way you can ban them all manually, you need to stop the spam right now! That's where our Lockdown module comes in. With this module, you can lock the entire server or specific channels. Stopping spam or messages all together. There are two types of lockdown:
+| Command | What it does |
+| --- | --- |
+| `/lockdown channel [channel] [duration] [reason]` | Lock one channel. |
+| `/lockdown server [duration] [reason]` | Lock every public channel, except the ignored ones. |
+| `/lockdown end [lockdown]` | Unlock a channel, or end a server lockdown. |
+| `/lockdown list` | Show the active lockdowns. |
+| `/slowmode <delay> [channel]` | Set or remove slowmode in a channel. |
 
-**1. Softlock**
+With a duration, the lockdown ends by itself.
 
-Softlock allows you to set a slowmode for either a specific channel, or the entire server at once. Ideal if it's busy but you don't want to stop chatting all together. All the slowmodes are restored once it ends.
+## Settings
 
-**2. Lockdown**
+### What gets locked
 
-Lockdown locks a channel for the roles you want, or the entire server. You can set a duration (or indefinitely) and the bot will keep the channels read-only. After the lockdown ends, all permissions are restored to the way they were. `/unlock` still unlocks the channel or server and you can provide a **duration** and **reason**.
+- **Block**: what members can't do while locked: sending messages, creating threads, adding reactions, and joining and speaking in voice.
+- **Lock voice channels in a server lockdown**.
 
-## How it works
+Staff (Administrator, Manage Server, Manage Channels or Manage Messages) always keep access. When a lockdown ends, permissions are restored exactly as they were before.
 
-- `/softlock` enables slowmode for the channel or entire server. [Excluded channels and categories](#configuring-the-lockdown-module) will not be slowed down. You can provide a duration (or none). If you provide a **duration** the bot will automatically restore the channel(s) to how they were after the duration. Otherwise you can use `/unlock` to unlock the channel, it will also restore each channel with the correct slowmode they had before it got locked. You can also provide a **reason** that will be sent to the channel for all users to see, to give additional context.
-- `/lockdown` is basically the same as `/softlock`, except that it disables messaging entirely. By default, we disable **Send Messages** and **All thread related permissions** for `@everyone` for either all channels or the entered channel. But if you have another role that explicitly has the **Send Messages** enabled for a channel, removing the permission from `@everyone` doesn't work! That's why you can select roles which also have each permission disabled explicitly, preventing anyone from speaking. You can also provide a duration, reason and the [excluded channels and categories](#configuring-the-lockdown-module) will not be locked.
-- `/unlock` also takes a channel or server argument and will remove the softlock or lockdown from the selected channel(s). It will restore all permissions and slowmodes to how they were before.
+### Ignored
 
-## Configuring the lockdown module
+- **Roles that keep access** during a lockdown.
+- **Channels** and **categories** that `/lockdown server` never locks. Private channels are skipped automatically.
 
-On the dashboard, there are a couple of settings you can tweak.
+### Channel notices
 
-![Lockdown Overview](../img/Lockdown-Overview.png)
+Post a message in each channel when it's locked and when it's unlocked.
 
-#### Enabled
+## Permissions
 
-Choose wheter you want the lockdown module to be enabled or disabled for your server. This includes softlock, lockdown and unlock.
-
-### Apply lockdown for these roles
-
-Outlined in red, the roles you select here, are the roles whose chat permissions are disabled when the channel (or server) gets locked. By default, we disable **Send Messages** and **All thread related permissions** for `@everyone`. But if you have another role that explicitly has the **Send Messages** enabled for a channel, removing the permission from `@everyone` doesn't work! That's why the roles you select here will also have each permission disabled explicitly, preventing anyone from speaking.
-
-### Excluded channels & categories
-
-Outlined in yellow, these channels and categories cannot be locked and will be ignored when the entire server is (soft)locked.
-
-### Commands
-
-You can enable or disable specific commands at the bottom of the page. If a command is disabled, nobody, including admins, can use it. This module has the following commands that you can toggle on the dashboard:
-
-_Click on the image to enlarge_
-
-![Commands](../img/Lockdown-Commands.png)
-
-## Frequently Asked Questions
-
-### **Does it restore the server to how it was?**
-
-Yes! The bot stores all channel permissions & slowmode from before the lockdown and will restore upon unlock. If it somehow doesn't restore correctly, [please contact us immediately](https://discord.quabot.net) and we will assist you and prevent this from happening in the future.
-
-### **What permissions do you need to use these commands?**
-
-By default, these commands are restricted to the following permissions:
-
-- For lockdown: **Administrator, Manage Channels or Manage Server**
-- For softlock & unlock: **Administrator, Manage Channels, Manage Roles or Manage Server**
-
-### **Does the bot lock voice channels?**
-
-Yes!
-
-### **What permissions are restricted?**
-
-The following permissions are **disabled** when a channel is locked (**not softlocked**):
-
-- Send Messages
-- Send Messages in Threads
-- Create Public Threads
-- Create Private Threads
-- Add Reactions
-- Connect to voice channel
-
-During a lockdown the users **cannot** communicate in a locked channel in any way. The channel is **fully** locked.
-
-For more information, visit the [permissions](../permissions.md) page.
-
-## Need Help?
-
-Join our [Discord server](https://discord.quabot.net) for support, bug reports, and setup help.
+QuaBot needs **Manage Channels** to change channel permissions.

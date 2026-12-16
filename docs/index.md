@@ -4,63 +4,27 @@ sidebar_position: 1
 
 # Welcome to QuaBot
 
-:::info v9 update released
-A major update has just been released. The wiki is currently very outdated.
-:::
+QuaBot is a multipurpose Discord bot that replaces a stack of separate bots. Moderation, tickets, verification, levels, logs, giveaways and much more are all configured from one dashboard at [quabot.net/dashboard](https://quabot.net/dashboard).
 
-> Need help getting started? [Visit the Getting Started page!](./getting-started.md) This page explains how to invite QuaBot.
+This wiki explains every module, what each setting does and how to fix common problems. It covers **QuaBot v9**.
 
-Welcome to the QuaBot wiki, this wiki is created to help you use QuaBot and explain it's features.
+## Start here
 
-QuaBot is the perfect Discord bot, it has advanced modules ranging from giveaways, reaction roles, logging and so much more.
+- **New to QuaBot?** Follow [Getting started](./getting-started.md) to invite the bot and set up your first modules.
+- **Something not working?** Check [Permissions](./permissions.md) and [Common issues](./common_issues.md). Most problems come down to a missing permission or QuaBot's role being too low.
+- **Looking for a command?** See the [full command list](./commands.md).
+- **Want more?** See what [Premium](./premium.md) adds.
 
-## Inviting QuaBot
+## Modules
 
-You can invite QuaBot to your server by visiting [invite.quabot.net](https://invite.quabot.net). You can also join our [support server](https://discord.quabot.net) for help and support.
+| Area | Modules |
+| --- | --- |
+| Moderation | [Moderation](./modules/moderation.md), [Auto Moderation](./modules/automod.md), [Appeals](./modules/appeals.md), [Reports](./modules/reports.md), [Logs](./modules/logs.md), [Lockdown](./modules/lockdown.md), [Auto Clean](./modules/auto-clean.md) |
+| Security | [Verification](./modules/verification.md), [Statistic Channels](./modules/statistic-channels.md) |
+| Management | [Tickets](./modules/tickets.md), [Applications](./modules/applications.md), [Message Sender](./embed-builder.md) |
+| Community | [Welcome & Goodbye](./modules/welcome.md), [Auto Roles](./modules/auto-role.md), [Reaction Roles](./modules/reaction-roles.md), [Role Links](./modules/role-links.md), [Channels](./modules/channels.md), [Starboard](./modules/starboard.md), [Giveaways](./modules/giveaways.md) |
+| Engagement | [Levels](./modules/levels.md), [Suggestions](./modules/suggestion.md), [Counting](./modules/counting.md), [Boost Messages](./modules/boost-messages.md), [AI](./modules/ai.md) |
 
-When inviting QuaBot, it will prompt you to select the server you want to invite it to. Select the server and click continue.
-You then need to select a few permissions, which are pre-selected.
-After selecting the server, you will be taken to the dashboard where you can configure the bot. More info about getting started with the dashboard can be found [here](/docs/getting-started).
+## Need help?
 
-## Required Permissions
-
-:::info Using Administrator Permissions
-You can use the Administrator permission. This will make sure QuaBot works, but it is not required, and you should not give Administrator to bots/users you do not trust.
-:::
-
-QuaBot requires the following permissions to work properly:
-
-| Permission                                | Reason                                                                                                 |
-| ----------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| `Manage Channels`                         | Required to move, add and edit channels, for the tickets module and various commands.                  |
-| `Manage Roles`                            | Required to add and remove roles, for the reaction roles module and various commands.                  |
-| `Manage Messages`                         | Required to delete messages, for the (including but not limited to) the moderation and automod module. |
-| `View Channels`                           | Required to view channels, for the logging module.                                                     |
-| `Read Message History`                    | Required to read message history, for the logging module.                                              |
-| `Send Messages`                           | Required to send messages, for the bot to respond to commands, and have various modules work.          |
-| `Send Messages in Threads`                | Required to send messages, for the bot to respond to commands, and have various modules work.          |
-| `Embed Links`                             | Required to send embeds, and have various modules working properly, including our social poster.       |
-| `Use External Emojis`                     | Required to use external emojis, for the reaction roles module and various statistics commands.        |
-| `Add Reactions`                           | Required to add reactions, for the reaction roles module.                                              |
-| `Kick Members`                            | Required to kick members, for the moderation module.                                                   |
-| `Ban Members`                             | Required to ban members, for the moderation module.                                                    |
-| `Timeout Members`                         | Required to ban members, for the moderation module.                                                    |
-| `Attach Files`                            | Required to send files, for example for ticket transcripts.                                            |
-| `Mention @everyone, @here, and All Roles` | Required to mention everyone, for example to ping staff in tickets.                                    |
-| `Adminstrator` (Optional)                 | Gives all permissions, makes sure QuaBot always works.                                                 |
-
-## QuaBot Role Position
-
-:::caution Warning
-Please make sure that the QuaBot role is above all roles it should manage. If the role is below for example the members role, it cannot give this role to members. (More info below)
-:::
-
-QuaBot requires the `QuaBot` role to be above all roles it should manage. This is to ensure that QuaBot can manage the roles properly. If the role is below for example the members role, it cannot give this role to members. You can move the role by dragging it in the role list in the server settings. If you're having trouble with this, you can always ask for help in our [support server](https://discord.quabot.net).
-
-![Role Position](./img/Home-Role.png)
-
-## Contributing
-
-You can contribute to this wiki by visiting the [GitHub repository](https://github.com/quabot/quabot.github.io). You can also join our [support server](https://discord.quabot.net) for help and support.
-
-This wiki is created by the QuaBot team, with the help of the community. We would like to thank everyone who has contributed to this wiki.
+Join the [QuaBot support server](https://discord.quabot.net) and ask in the support channel. You can also report bugs with `/bug-report`.
