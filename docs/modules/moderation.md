@@ -65,13 +65,14 @@ QuaBot needs the **View Audit Log** permission for this.
 
 Rules punish automatically when a member collects too many cases. For example: *mute for 1 hour when a member reaches 3 warns within 7 days*.
 
-Each rule has:
+A rule reads as one sentence, and you change the parts inside it:
 
-- **Mode**: *a member reaches* a number of cases, or *every* time they get that many.
-- **Amount** and **of** which case type (warns, mutes, kicks, softbans or bans).
-- **Only count recent cases**, **within** a time window. Otherwise all cases count, except revoked ones.
-- **Count cases created by**: staff (commands and right-click), automod, and/or manual actions in Discord.
-- **Action**: warn, mute, kick, softban or ban, or add or remove roles, with a reason and an optional duration.
+- when a member **reaches** a number of cases, or **gets every** so many of them;
+- the **amount** and the **type of case** (warns, mutes, kicks, softbans or bans);
+- cases **in the last** so many hours or days, or **in total**. Revoked cases never count;
+- the **action**: warn, mute, kick, softban or ban, or give or remove roles, with a duration and reason where they apply.
+
+With **Count cases by** you choose which cases count: made by staff (commands and right-click), by automod, or by manual actions in Discord.
 
 Cases created by a rule never count towards rules themselves.
 

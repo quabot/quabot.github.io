@@ -39,7 +39,7 @@ The message with the verify button. Send it with `/verification panel [channel]`
 
 ### Security
 
-- **Alt protection**: stop brand new accounts from verifying. Accounts must be older than the age you set.
+- **Minimum account age**: stop brand new accounts from verifying. Accounts must be older than the age you set. To act on new accounts as soon as they join, without verification, use a [join guard](./automod.md#join-guards).
 - **Attempts** (captcha and question): a **cooldown after a failed attempt**, optionally **doubled after every failure** (10s, 20s, 40s… up to 1 hour), and **kick after** a number of failed attempts (0 means never).
 - **Kick unverified members** ([Premium](../premium.md)): kick members who don't verify in time.
 

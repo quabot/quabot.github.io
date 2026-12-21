@@ -61,7 +61,7 @@ There are three leaderboards: **all time**, **this month** (starts over on the 1
 
 - `/invite-leaderboard [period]` shows a leaderboard.
 - **Leaderboard messages**: up to 3 messages in a channel that always show a leaderboard. QuaBot edits them with the latest top 10, every 15 minutes up to once a day.
-- **Leaderboard roles**: a role for the 1st, 2nd and 3rd place of each leaderboard. The roles move to the new top 3 once an hour.
+- **Leaderboard position roles**: give one or more roles to people at certain positions, for example a role for 1st place and another for 2nd and 3rd. Pick which leaderboard they're for: all time, this month or this week. The roles are updated once an hour, and anyone else who has them loses them.
 
 ## Blacklist
 
