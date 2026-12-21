@@ -35,6 +35,10 @@ Staff skip most rules. If you're an admin, have Manage Server or have a staff ro
 
 Give QuaBot the **View Audit Log** permission. It reads Discord's audit log to see who deleted a message, banned someone or changed a role.
 
+## The Invite Tracker doesn't know who invited someone
+
+QuaBot needs **Manage Server** to see invite uses. Joins from before QuaBot had that permission, or while QuaBot was offline, can't be matched to an invite. Joins through the vanity link have no inviter. Someone who invited a member but is blacklisted still has their invites saved, they just don't earn rewards or leaderboard places.
+
 ## Welcome cards, statistic channels or tickets don't work
 
 - **Welcome:** QuaBot needs Send Messages and Attach Files in the welcome channel.

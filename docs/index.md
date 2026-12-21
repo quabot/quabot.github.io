@@ -23,7 +23,7 @@ This wiki explains every module, what each setting does and how to fix common pr
 | Security | [Verification](./modules/verification.md), [Statistic Channels](./modules/statistic-channels.md) |
 | Management | [Tickets](./modules/tickets.md), [Applications](./modules/applications.md), [Message Sender](./embed-builder.md) |
 | Community | [Welcome & Goodbye](./modules/welcome.md), [Auto Roles](./modules/auto-role.md), [Reaction Roles](./modules/reaction-roles.md), [Role Links](./modules/role-links.md), [Channels](./modules/channels.md), [Starboard](./modules/starboard.md), [Giveaways](./modules/giveaways.md) |
-| Engagement | [Levels](./modules/levels.md), [Suggestions](./modules/suggestion.md), [Counting](./modules/counting.md), [Boost Messages](./modules/boost-messages.md), [AI](./modules/ai.md) |
+| Engagement | [Levels](./modules/levels.md), [Invite Tracker](./modules/invite-tracker.md), [Suggestions](./modules/suggestion.md), [Counting](./modules/counting.md), [Boost Messages](./modules/boost-messages.md), [AI](./modules/ai.md) |
 
 ## Need help?
 

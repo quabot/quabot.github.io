@@ -155,6 +155,14 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/level set <user> <xp>` | Set a user's level progress. (Staff Only) |
 | `/rank [user]` | View your XP & level progress. |
 
+## Invite Tracker
+
+| Command | Description |
+| --- | --- |
+| `/invite-leaderboard [period]` | View the all-time, monthly or weekly invite leaderboard. |
+| `/invites [user]` | View your regular, left, fake and total invites. |
+| `/inviter [user]` | See who invited a member. |
+
 ## Reaction roles
 
 | Command | Description |

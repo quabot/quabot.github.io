@@ -16,7 +16,7 @@ Every statistics page has a time range at the top. Pick a **preset** (last 24 ho
 - **Messages**: sent, edited and deleted messages over time, an activity heatmap (which hours and days are busiest), the number of unique members and channels that were active, the share of messages per channel and per member, and how many commands were used. You can also see reactions, mentions and links shared.
 - **Members**: joins, leaves and total members over time, activity, the most-used invite codes and the commands members used.
 - **Channels**: messages per channel and when each channel is active.
-- **Invites**: invite uses over time, the top invite codes and the top inviters.
+- **Invites**: invite uses over time, how many people joined with an invite, are still here, left again or were fake, and the retention, and the same per inviter and per invite link. The [Invite Tracker](./modules/invite-tracker.md) overview shows the same numbers.
 
 ## Privacy
 

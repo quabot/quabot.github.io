@@ -16,8 +16,9 @@ The invite link asks for **Administrator** plus the permissions below. Administr
 | Send Messages, Embed Links, Attach Files | Replies, logs, welcome cards, panels and transcripts |
 | Manage Messages | Deleting messages: auto moderation, `/purge`, auto clean, channel rules, proof messages |
 | Add Reactions, Use External Emojis | Reaction roles, auto reactions, starboard, counting, suggestions |
-| Manage Roles | Giving and removing roles: auto roles, reaction roles, level rewards, role links, verification, mute role |
+| Manage Roles | Giving and removing roles: auto roles, reaction roles, level and invite rewards, role links, verification, mute role |
 | Manage Channels | Tickets, lockdown, statistic channels, `/channel`, `/slowmode` |
+| Manage Server | Seeing which invite someone joined with, for the [Invite Tracker](./modules/invite-tracker.md) and invite statistics |
 | Kick Members, Ban Members, Moderate Members | Kicks, bans and mutes (timeouts) from moderation, auto moderation and join guards |
 | View Audit Log | Showing who did something in [Logs](./modules/logs.md), and [cases for actions in Discord](./modules/moderation.md#actions-in-discord) |
 | Manage Threads, Create Public/Private Threads, Send Messages in Threads | Ticket staff threads, suggestion threads, application threads |
@@ -31,7 +32,7 @@ Channel permission overwrites can take permissions away in a single channel. If 
 
 Discord only lets a bot manage roles and members **below** its own highest role. If QuaBot's role is too low:
 
-- it can't give or remove roles that are above it (auto roles, reaction roles, rewards, verification);
+- it can't give or remove roles that are above it (auto roles, reaction roles, level and invite rewards, leaderboard roles, verification);
 - it can't kick, ban or mute members whose highest role is above it.
 
 **Fix:** go to Server Settings → Roles and drag QuaBot's role above every role it should manage, and above the roles of members it should be able to moderate. The server owner can never be moderated by a bot.
