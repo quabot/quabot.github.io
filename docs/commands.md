@@ -23,6 +23,7 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/setup logs <channel>` | Log server events (deleted messages, joins, bans, ...) to a channel. |
 | `/setup starboard <channel> [emoji] [stars]` | Repost messages that get enough reactions. |
 | `/setup auto-roles <role> [bot-role]` | Give roles to new members automatically. |
+| `/setup temp-voice [channel]` | Let members make their own voice channel by joining a channel. |
 
 ## Moderation
 
@@ -80,6 +81,32 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/voice move <user> <channel>` | Move a member to another voice channel. |
 | `/voice move-all <from> <to>` | Move everyone from one voice channel to another. |
 | `/voice move-here <to>` | Move everyone in your current voice channel to another voice channel. |
+
+## Temp Voice
+
+For the voice channel you're in. See [Temp Voice](./modules/temp-voice.md).
+
+| Command | Description |
+| --- | --- |
+| `/tempvoice panel` | Send the control panel again in your channel's chat. |
+| `/tempvoice info` | See the owner and settings of the channel you are in. |
+| `/tempvoice rename <name>` | Rename your channel. |
+| `/tempvoice limit <members>` | Set how many members can join. |
+| `/tempvoice lock` | Only let trusted members join. |
+| `/tempvoice unlock` | Let everyone join again. |
+| `/tempvoice hide` | Only show your channel to trusted members. |
+| `/tempvoice show` | Show your channel to everyone again. |
+| `/tempvoice trust <user>` | Always let a member see and join your channel. |
+| `/tempvoice untrust <user>` | Stop trusting a member. |
+| `/tempvoice block <user>` | Keep a member out of your channel. |
+| `/tempvoice unblock <user>` | Let a blocked member in again. |
+| `/tempvoice kick <user>` | Disconnect a member from your channel. |
+| `/tempvoice bitrate` | Change the audio quality of your channel. |
+| `/tempvoice region` | Change the voice region of your channel. |
+| `/tempvoice claim` | Take over a channel when its owner left. |
+| `/tempvoice transfer <user>` | Give your channel to another member. |
+| `/tempvoice delete` | Delete your channel. |
+| `/tempvoice list` | See all temp channels that are open (staff only). |
 
 ## Tickets
 
