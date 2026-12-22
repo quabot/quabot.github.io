@@ -1,10 +1,10 @@
-# Temp Voice
+# Temporary Voice Channels
 
 Members join a voice channel (the hub) and get their own. They manage it from a panel in the channel's chat, and it's deleted when everyone leaves.
 
 ## Setup
 
-1. Turn on **Temp Voice** on the dashboard. The first hub is added for you.
+1. Turn on **Temporary Voice Channels** on the dashboard. The first hub is added for you.
 2. Save. QuaBot makes a **Join to create** channel, or pick one of your own voice channels.
 3. Join it in Discord to try it.
 
@@ -55,7 +55,7 @@ Under **More options**:
 
 ## Managing a channel
 
-The owner uses the panel in the channel's chat, or `/tempvoice` ([all commands](../commands.md#temp-voice)).
+The owner uses the panel in the channel's chat, or `/tempvoice` ([all commands](../commands.md#temporary-voice-channels)).
 
 - **Lock** and **Hide** keep out everyone except trusted members and staff. People already inside can stay.
 - **Trust** always lets members see and join. **Block** keeps them out, and disconnects them if they're inside.
@@ -94,7 +94,7 @@ Full, locked and hidden channels are skipped, and so is the AFK channel. Discord
 
 ## Live channels and statistics
 
-The **Live channels** tab shows every temp channel that's open, with its owner and members, and lets you delete it. **Statistics → Temp Voice** shows how many channels are made, how long they stay open, the busiest hours and the most used hub. It counts channels, not who was in them.
+The **Live channels** tab shows every temp channel that's open, with its owner and members, and lets you delete it. **Statistics → Temporary Voice Channels** shows how many channels are made, how long they stay open, the busiest hours and the most used hub. It counts channels, not who was in them.
 
 ## Names and statuses
 

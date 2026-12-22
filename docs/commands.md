@@ -82,9 +82,9 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/voice move-all <from> <to>` | Move everyone from one voice channel to another. |
 | `/voice move-here <to>` | Move everyone in your current voice channel to another voice channel. |
 
-## Temp Voice
+## Temporary Voice Channels
 
-For the voice channel you're in. See [Temp Voice](./modules/temp-voice.md).
+For the voice channel you're in. See [Temporary Voice Channels](./modules/temp-voice.md).
 
 | Command | Description |
 | --- | --- |

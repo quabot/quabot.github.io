@@ -39,7 +39,7 @@ Premium is **per server** and costs **$1.99 per month**; prices can differ per r
 | [Role links](./modules/role-links.md) | 10 | 100 |
 | [Auto purge and auto delete](./modules/auto-clean.md) channels | 3 | 50 |
 | [Statistic channels](./modules/statistic-channels.md) | 5 | 15 |
-| [Temp Voice](./modules/temp-voice.md) hubs | 1 | 10 |
+| [Temporary Voice Channels](./modules/temp-voice.md) hubs | 1 | 10 |
 | Statistic channel update interval | 30 minutes | 10 minutes |
 | **AI** | | |
 | [AI chatbot](./modules/ai.md) | ✅ | ✅ |
