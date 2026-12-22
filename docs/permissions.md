@@ -24,6 +24,7 @@ The invite link asks for **Administrator** plus the permissions below. Administr
 | Manage Threads, Create Public/Private Threads, Send Messages in Threads | Ticket staff threads, suggestion threads, application threads |
 | Manage Nicknames, Change Nickname | QuaBot's nickname in your server |
 | Connect, Move Members | [Temp Voice](./modules/temp-voice.md), the `/voice` commands |
+| Set Voice Channel Status | The status of [temp channels](./modules/temp-voice.md) |
 | Mute Members, Deafen Members | The `/voice` commands |
 | Mention Everyone | Pinging roles in tickets, reports and appeals |
 

@@ -92,6 +92,7 @@ For the voice channel you're in. See [Temp Voice](./modules/temp-voice.md).
 | `/tempvoice info` | See the owner and settings of the channel you are in. |
 | `/tempvoice rename <name>` | Rename your channel. |
 | `/tempvoice limit <members>` | Set how many members can join. |
+| `/tempvoice status [text]` | Change the line under your channel name. |
 | `/tempvoice lock` | Only let trusted members join. |
 | `/tempvoice unlock` | Let everyone join again. |
 | `/tempvoice hide` | Only show your channel to trusted members. |
@@ -101,11 +102,16 @@ For the voice channel you're in. See [Temp Voice](./modules/temp-voice.md).
 | `/tempvoice block <user>` | Keep a member out of your channel. |
 | `/tempvoice unblock <user>` | Let a blocked member in again. |
 | `/tempvoice kick <user>` | Disconnect a member from your channel. |
+| `/tempvoice waiting-room` | Open or close a waiting room for your channel. |
+| `/tempvoice request <channel>` | Ask to join a locked channel. |
 | `/tempvoice bitrate` | Change the audio quality of your channel. |
 | `/tempvoice region` | Change the voice region of your channel. |
 | `/tempvoice claim` | Take over a channel when its owner left. |
 | `/tempvoice transfer <user>` | Give your channel to another member. |
 | `/tempvoice delete` | Delete your channel. |
+| `/tempvoice reset` | Forget the saved settings for your next channel. |
+| `/tempvoice ban <user> [duration]` | Stop a member from making temp channels (staff only). |
+| `/tempvoice unban <user>` | Let a member make temp channels again (staff only). |
 | `/tempvoice list` | See all temp channels that are open (staff only). |
 
 ## Tickets
