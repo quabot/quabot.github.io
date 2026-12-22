@@ -17,9 +17,9 @@ QuaBot reads Discord's audit log to see who did something, so give it the **View
 | Voice | Joining, leaving and moving between voice channels |
 | Invites | Created and deleted invites |
 
-Punishments and case changes are logged by [Moderation](./moderation.md#logs), and auto moderation actions by [Auto Moderation](./automod.md).
+Punishments, case changes and [auto moderation](./automod.md) actions are in the **Moderation** tab of the same page. They work separately: they keep working when server logs are off, and ignored roles and channel filters don't apply to them. The **Other modules** tab shows where the invite tracker, join guards, suggestions, tickets and verification log to, with a link to change it.
 
-## Settings
+## Server log settings
 
 ### General
 

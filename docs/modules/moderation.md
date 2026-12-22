@@ -60,6 +60,7 @@ QuaBot needs the **View Audit Log** permission for this.
 - **DM members** when they're warned, muted, kicked, softbanned or banned, and when a punishment ends or is lifted. Choose whether the DM shows the staff member, reason and duration.
 - **Custom DM messages** ([Premium](../premium.md)): replace QuaBot's DM with your own message. Variables like `{reason}` and `{duration}` work.
 - **Channel message**: post a short message in the channel where the punishment happened, and optionally delete it after a while.
+- **Staff logs**: log punishments and changes to cases in a staff channel. Choose what to log on the [Logs page](#logs).
 
 ### Moderation rules
 
@@ -78,24 +79,24 @@ Cases created by a rule never count towards rules themselves.
 
 Every time a rule runs, it's logged. Free servers get 3 rules, [Premium](../premium.md) 25.
 
-### Logs
-
-Log punishments and changes to cases (notes added, cases closed or deleted) in a staff channel. You can pick a channel per event.
-
 ### Commands
 
 Who can use each moderation command: pick allowed roles, and/or permissions such as Ban Members. [Staff roles](../permissions.md#staff-roles) always have access.
 
-### Immune
+### Immunity and aliases
 
 - **Immune to everything**: members with these roles can't be punished at all.
 - **Immune to specific punishments**: protect roles from one kind of punishment only.
 
 Administrators and the server owner are always immune.
 
-### Reason aliases
+#### Reason aliases
 
 Shortcuts for reasons you use often. Typing the alias as the reason (for example `/warn reason: spam`) uses the full text you set.
+
+### Logs
+
+Log punishments and changes to cases (notes added, cases closed or deleted) in a staff channel. Switch it on under **Notifications**, and pick the events and channels on the dashboard's **Logs** page, in the **Moderation** tab. You can use a different channel per event.
 
 ## Appeals and reports
 

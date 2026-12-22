@@ -55,7 +55,7 @@ Join guards act on suspicious accounts the moment they join. A guard runs when a
 - the member wears a certain **server tag**;
 - the account is an **unverified app**.
 
-Actions: report, DM, add/remove/set roles, warn, mute, kick or ban. Every time a guard runs, it's logged in the guard **log channel**.
+Actions: report, DM, add/remove/set roles, warn, mute, kick or ban. Every time a guard runs, it can be logged in a channel: turn on **Log join guards** and pick one.
 
 Free servers get 2 join guards, [Premium](../premium.md) 10.
 
