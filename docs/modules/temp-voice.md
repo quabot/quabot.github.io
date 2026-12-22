@@ -86,11 +86,11 @@ A message with buttons that bring members to a voice channel. Set it up on the *
 | Button | Goes to |
 | --- | --- |
 | **Empty channel** | A channel with nobody in it, or a hub when there is none |
-| **Random channel** | Any channel with people in it |
+| **Random channel** | Any channel with people in it, or an empty one when nobody is in voice |
 | **Most members** | The fullest channel that still has room |
-| **Trending** | The channel most people joined in the last 15 minutes |
+| **Trending** | The channel most people joined in the last 15 minutes, or else the one with the most members |
 
-Full, locked and hidden channels are skipped, and so is the AFK channel. Discord only lets bots move members who are in voice already, so others get a link to click.
+Full, locked and hidden channels are skipped, and so are the AFK channel and the channel you're already in. Testing on your own? Then only **Empty channel** and **Random channel** have somewhere to go. Discord only lets bots move members who are in voice already, so others get a link to click.
 
 ## Live channels and statistics
 
