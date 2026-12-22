@@ -63,7 +63,7 @@ The owner uses the panel in the channel's chat, or `/tempvoice` ([all commands](
 - **Transfer** gives the channel to someone else in it. **Claim** takes over a channel after its owner left.
 - Discord only allows 2 renames per 10 minutes for each channel.
 
-Server staff can always see, join and manage temp channels, and can't be blocked or kicked. Members with Administrator can never be kept out of a channel.
+Server staff can always see and join temp channels, and can't be blocked or kicked. In someone else's channel they can use every control, in their own channel only the ones that are turned on. Members with Administrator can never be kept out of a channel.
 
 ## Waiting rooms and requests
 
