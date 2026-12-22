@@ -73,13 +73,10 @@ Pick a log channel to see invites being created and deleted, who joined with whi
 
 ## Statistics
 
-The **Overview** tab shows, for the last 7, 30 or 90 days, the last year or all time:
+[Statistics → Invites](../statistics.md) shows, for any time range:
 
 - how many people joined with an invite, how many are still here, left again or were fake, and the **retention** (how many of the joins that count are still here);
-- joins per day next to fake accounts;
 - every inviter and every invite link with joined, still here, left, fake and retention.
-
-[Statistics → Invites](../statistics.md) shows the same numbers for any time range.
 
 ## Commands
 
