@@ -16,14 +16,16 @@ The invite link asks for **Administrator** plus the permissions below. Administr
 | Send Messages, Embed Links, Attach Files | Replies, logs, welcome cards, panels and transcripts |
 | Manage Messages | Deleting messages: auto moderation, `/purge`, auto clean, channel rules, proof messages |
 | Add Reactions, Use External Emojis | Reaction roles, auto reactions, starboard, counting, suggestions |
-| Manage Roles | Giving and removing roles: auto roles, reaction roles, level and invite rewards, role links, verification, mute role |
-| Manage Channels | Tickets, lockdown, statistic channels, `/channel`, `/slowmode` |
+| Manage Roles | Giving and removing roles: auto roles, reaction roles, level and invite rewards, role links, verification, mute role, and who can join temp channels |
+| Manage Channels | Tickets, lockdown, statistic channels, temp channels, `/channel`, `/slowmode` |
 | Manage Server | Seeing which invite someone joined with, for the [Invite Tracker](./modules/invite-tracker.md) and invite statistics |
 | Kick Members, Ban Members, Moderate Members | Kicks, bans and mutes (timeouts) from moderation, auto moderation and join guards |
 | View Audit Log | Showing who did something in [Logs](./modules/logs.md), and [cases for actions in Discord](./modules/moderation.md#actions-in-discord) |
 | Manage Threads, Create Public/Private Threads, Send Messages in Threads | Ticket staff threads, suggestion threads, application threads |
 | Manage Nicknames, Change Nickname | QuaBot's nickname in your server |
-| Move Members, Mute Members, Deafen Members | The `/voice` commands |
+| Connect, Move Members | [Temporary Voice Channels](./modules/temp-voice.md), the `/voice` commands |
+| Set Voice Channel Status | The status of [temp channels](./modules/temp-voice.md) |
+| Mute Members, Deafen Members | The `/voice` commands |
 | Mention Everyone | Pinging roles in tickets, reports and appeals |
 
 Channel permission overwrites can take permissions away in a single channel. If something works in one channel but not in another, check that channel's permissions for QuaBot's role.
