@@ -55,7 +55,7 @@ Under **More options**:
 
 ## Managing a channel
 
-The owner uses the panel in the channel's chat, or `/tempvoice` ([all commands](../commands.md#temporary-voice-channels)).
+The owner uses the panel in the channel's chat, or `/tempvoice` ([all commands](../commands.md#temporary-voice-channels)). Waiting room, bitrate, region, transfer and delete are behind the **•••** button.
 
 - **Lock** and **Hide** keep out everyone except trusted members and staff. People already inside can stay.
 - **Trust** always lets members see and join. **Block** keeps them out, and disconnects them if they're inside.
