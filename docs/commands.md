@@ -66,7 +66,7 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/channel topic [topic] [channel]` | Set or clear the channel topic. |
 | `/role add <user> <role>` | Add a role to a user. |
 | `/role all <role> <action>` | Give all users a role. |
-| `/role color <role> <color>` | Set the color of a role. |
+| `/role color <role> [color]` | Set the color of a role. Leave the color empty to pick one. |
 | `/role create <name> [mentionable] [color]` | Create a role. |
 | `/role list` | List all roles in the server. |
 | `/role remove <user> <role>` | Remove a role from a user. |
