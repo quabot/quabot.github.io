@@ -11,7 +11,7 @@ Delete messages in a channel after a delay, with filters. Add a channel and set:
 - **Name** and **channel**;
 - **Delete after**: how long after sending (up to 30 days; 0 deletes right away);
 - **Only delete media**: only messages with images, videos or other media;
-- **Delete messages from**: bots and humans, bots only, or humans only;
+- **Delete messages from**: bots and humans, bots only, or humans only. From QuaBot itself, only answers to commands and buttons are deleted, so its panels stay;
 - **Delete messages longer than / shorter than** a number of characters;
 - **Bypass roles**: messages from members with any of these roles are never deleted.
 
