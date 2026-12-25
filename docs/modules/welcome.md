@@ -34,7 +34,7 @@ Celebrate member count milestones, for example 1,000 members, with a message in 
 
 ## Join cooldown
 
-Stop members from rejoining right after they left: members who rejoin within the cooldown are kicked. Optionally **send them a DM** explaining why.
+This is on the [Raid Protection](./raid-protection.md#join-cooldown) page of the dashboard. Stop members from rejoining right after they left: members who rejoin within the cooldown are kicked. Optionally **send them a DM** explaining why.
 
 ## Permissions
 

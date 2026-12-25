@@ -21,6 +21,10 @@ Premium is **per server** and costs **$1.99 per month**; prices can differ per r
 | [Appeal](./modules/appeals.md) questions | 2 | 5 |
 | [Report](./modules/reports.md) reasons | 5 | 24 |
 | [Join guards](./modules/automod.md#join-guards) | 2 | 10 |
+| [Raid Protection](./modules/raid-protection.md) | ✅ | ✅ |
+| Alt account alerts and own points in Raid Protection | ❌ | ✅ |
+| Raid history | Last 5 raids | 90 days |
+| Raid statistics | 30 days | 90 days |
 | Custom verification panel | ❌ | ✅ |
 | Kick unverified members | ❌ | ✅ |
 | **Community** | | |
