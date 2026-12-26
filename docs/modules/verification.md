@@ -26,16 +26,25 @@ How new members prove they're human:
 - **Give roles**: given when a member verifies.
 - **Remove roles**: removed when they verify, for example an "Unverified" role given by [Auto Roles](./auto-role.md).
 - **Remember verified members**: members who verified before are verified again automatically when they rejoin.
-- **DM new members**: tell new members where to verify.
 
 QuaBot's role must be above these roles. See [role position](../permissions.md#quabot-role-position).
 
-### Panel
+### Verify channel
 
-The message with the verify button. Send it with `/verification panel [channel]`; changes on the dashboard update it automatically.
+Pick a channel that new members can see and press **Send panel**. QuaBot posts the message with the verify button there. You can also use `/verification panel [channel]`.
 
-- **Channel**, **button label**, **button emoji** and **button color** (blurple, grey, green or red).
-- **Custom message** ([Premium](../premium.md)): replace QuaBot's default panel text with your own message.
+- **Send again** posts a new panel and removes the old one.
+- If you pick another channel, press **Move panel here**. Until then the panel stays in the old channel.
+
+### Messages
+
+- **Verify button**: the label, emoji and color (blurple, grey, green or red). The panel in Discord changes when you save.
+- **Custom message** ([Premium](../premium.md)): replace the text of the panel with your own message. Everyone sees the same panel, so only server variables work here.
+- **Panel for every new member**: send the panel again each time someone joins, with a mention.
+  - **Remove it afterwards** deletes the message when the member verified or left.
+  - **Use your own message** ([Premium](../premium.md)) supports variables for the member, like `{user}` and `{user.name}`.
+  - It isn't sent during a [raid](./raid-protection.md), or to members who are verified automatically. Keep the normal panel posted too, for members who are already in your server.
+- **DM new members**: tell new members in which channel they can verify.
 
 ### Security
 
