@@ -29,6 +29,15 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 
 | Command | Description |
 | --- | --- |
+| `/antinuke check <member>` | See how close someone is to a limit, and what QuaBot could take away. |
+| `/antinuke history` | See who was stopped lately. |
+| `/antinuke pause [minutes]` | Stop counting for a while, for a big clean-up. |
+| `/antinuke resume` | Start counting again. |
+| `/antinuke status` | See if Antinuke works, and what is missing. |
+| `/backup create [name]` | Make a server backup now. Premium. |
+| `/backup delete <backup>` | Delete a backup. Premium. |
+| `/backup list` | See the backups of this server. |
+| `/backup restore <backup>` | See what changed since a backup, and pick what comes back. Premium. |
 | `/ban <user> [reason] [duration] [delete_messages]` | Ban a user, also works for users that are not in the server. |
 | `/ban-id <user_id> [reason] [duration] [delete_messages]` | Ban a user by their ID, for users that are not in the server. |
 | `/cases archive <case>` | Archive a closed case (hidden from the user). |

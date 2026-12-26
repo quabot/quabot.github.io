@@ -25,7 +25,13 @@ Premium is **per server** and costs **$1.99 per month**; prices can differ per r
 | Alt account alerts and own points in Raid Protection | ❌ | ✅ |
 | Raid history | Last 5 raids | 90 days |
 | Raid statistics | 30 days | 90 days |
-| Custom text for verification panels | ❌ | ✅ |
+| [Antinuke](./modules/antinuke.md) with your own limits, and undo | ✅ | ✅ |
+| Members and bots without limits in Antinuke | 5 | 25 |
+| Antinuke limits per role, and undo by itself | ❌ | ✅ |
+| Antinuke reports | Last 5 | Last 50 |
+| Antinuke statistics | 30 days | 90 days |
+| [Daily server backups](./modules/antinuke.md#server-backups) | Latest one | Last 14 |
+| Make and restore server backups yourself | ❌ | ✅ |
 | Kick unverified members | ❌ | ✅ |
 | **Community** | | |
 | [Ticket](./modules/tickets.md) panels | 4 | 25 |
