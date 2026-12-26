@@ -45,6 +45,11 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/lockdown server [duration] [reason]` | Lock every public channel, except the ignored ones. |
 | `/mute <user> [duration] [reason]` | Mute (timeout) a member. |
 | `/purge <amount> [user] [contains] [bots]` | Delete recent messages in this channel. |
+| `/raid check <member>` | See how suspicious an account looks. |
+| `/raid end [false-alarm]` | End raid mode and let normal members in. |
+| `/raid history` | See the last raids. |
+| `/raid start` | Turn raid mode on yourself. |
+| `/raid status` | See if raid protection works, and if there is a raid now. |
 | `/report message` | Report a message (by link) to this server's staff. |
 | `/report user <user>` | Report a member to this server's staff. |
 | `/slowmode <delay> [channel]` | Set or remove slowmode in a channel. |

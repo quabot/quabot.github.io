@@ -53,9 +53,12 @@ Join guards act on suspicious accounts the moment they join. A guard runs when a
 - the username looks **generated**;
 - the name **contains** certain words;
 - the member wears a certain **server tag**;
-- the account is an **unverified app**.
+- the account is an **unverified app**;
+- the account **looks suspicious**, with the [score](./raid-protection.md#points) of Raid Protection.
 
 Actions: report, DM, add/remove/set roles, warn, mute, kick or ban. Every time a guard runs, it can be logged in a channel: turn on **Log join guards** and pick one.
+
+A server's join guards can ban 10 accounts in 10 minutes together. After that, accounts get a timeout of 1 hour instead and staff is told, so a mistake can't empty your server.
 
 Free servers get 2 join guards, [Premium](../premium.md) 10.
 
