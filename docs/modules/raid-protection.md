@@ -2,7 +2,7 @@
 
 QuaBot looks at everyone who joins. When many suspicious accounts join at once, it tells your staff, and pauses invites until it's quiet if you want.
 
-**QuaBot never bans or kicks accounts because of a raid.** Everything it does by itself can be undone. Only your staff can ban, from the raid report, after confirming the list.
+**QuaBot never bans or kicks accounts because of a raid.** Everything it does by itself can be undone. Only your staff can kick or ban, from the raid report.
 
 ## Setup
 
@@ -30,7 +30,7 @@ Every account gets points, up to 100. From 40 it's suspicious.
 | Name looks like others who just joined (`raider_01`, `R41der.17`) | 25 |
 | Made around the same time as others who just joined | 20 |
 | No avatar | 15 |
-| Name looks generated | 10 |
+| Name looks generated: letters and then 4 or more numbers (`brightfox48213`), but not a birth year (`alex1998`) | 10 |
 
 `/raid check` shows the score of a member. With [Premium](../premium.md) you can change the points.
 
@@ -55,13 +55,25 @@ Normal members who joined during the raid get their auto roles when it's over. T
 
 After the raid, the alert changes into a report with the number of joins, the invites that were used and what QuaBot did. Its buttons are for staff:
 
-- **Show members**: everyone who joined, most suspicious first.
+- **Show members**: everyone who joined, most suspicious first. You can also [moderate them](#moderate-members) there.
 - **Ban suspicious...**: shows who will be banned and asks you to confirm. You need **Ban Members**. Staff, and members who got another role since they joined, are left out. 200 accounts at most each time.
 - **Undo bans**: unbans everyone that was banned from this report.
 - **Let everyone in**: takes away timeouts and gives everyone their auto roles.
 - **False alarm**: while it's on. Does the same, and QuaBot doesn't look for raids for 30 minutes.
 
 All raids are on the **Raids** tab of the dashboard for 90 days. Free servers see the last 5.
+
+### Moderate members
+
+Press **Show members** and pick one or more members in the menu, or use **Pick this page** for all 15 on the page. Then:
+
+- **Timeout**, **Kick** and **Ban** work right away, with the reason "Joined during a raid."
+- **•••** has the same three with a reason you write yourself. Your reason aliases work too.
+- **Let in** takes away their timeout and gives them their auto roles.
+
+Everyone who can use the moderation commands as staff can do this. A timeout is as long as the one you set on the **Protection** tab. Bans also delete their messages from the last hour. Everything is saved as a normal case on your name, with the same DMs and logs as the commands. Members who already left can still be banned, but that doesn't make a case. Staff, immune members and members with the same or a higher role than you are skipped.
+
+A timeout you give here stays when the raid ends, unless you press **Let in**, **Let everyone in** or **False alarm**.
 
 ## Alt accounts
 
