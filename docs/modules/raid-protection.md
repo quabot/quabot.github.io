@@ -4,6 +4,8 @@ QuaBot looks at everyone who joins. When many suspicious accounts join at once, 
 
 **QuaBot never bans or kicks accounts because of a raid.** Everything it does by itself can be undone. Only your staff can kick or ban, from the raid report.
 
+Staff or bots that destroy your server from inside are stopped by [Antinuke](./antinuke.md).
+
 ## Setup
 
 1. Turn on **Raid Protection** on the dashboard.
