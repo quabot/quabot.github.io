@@ -36,6 +36,31 @@ Every account gets points, up to 100. From 40 it's suspicious.
 
 A score is a guess: many normal members have a new account or no avatar. That's why one suspicious member is never a raid.
 
+## Threat level
+
+A score from 0 to 100 for how risky it is in your server right now. It's at the top of the dashboard page and in `/raid status`, always with the reasons.
+
+| Score | Level |
+| --- | --- |
+| 0 to 24 | Low |
+| 25 to 49 | Elevated |
+| 50 to 74 | High |
+| 75 to 100 | Critical |
+
+| What counts | Points at most |
+| --- | --- |
+| There is a raid now | 60 |
+| A raid in the last 3 days, fewer points the longer ago it was | 30 |
+| More than one raid in the last 7 days | 10 |
+| Suspicious accounts that joined in the last day | 25 |
+| Many more punishments than normal in the last day | 20 |
+| Many more joins than normal in the last day | 15 |
+| Possible alts of banned members in the last day (Premium) | 10 |
+
+False alarms don't count as a raid. "Normal" is your own average of the last 2 weeks. For joins, QuaBot needs a few days first.
+
+It's updated every 10 minutes, and when a raid starts or ends. Staff gets a message in the alert channel when it gets high. You can change that to only critical, or turn it off, on the **Detection** tab. The threat level never does anything by itself. The highest score of every day is in the statistics.
+
 ## Protection
 
 What QuaBot does until the raid is over. With **Only tell staff**, staff turns it on with **Protect now** on the alert, or with `/raid start`.
