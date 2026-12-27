@@ -25,7 +25,6 @@ Premium is **per server** and costs **$1.99 per month**; prices can differ per r
 | Alt account alerts and own points in Raid Protection | ❌ | ✅ |
 | Raid history | Last 5 raids | 90 days |
 | Raid statistics | 30 days | 90 days |
-| Custom text for verification panels | ❌ | ✅ |
 | Kick unverified members | ❌ | ✅ |
 | **Community** | | |
 | [Ticket](./modules/tickets.md) panels | 4 | 25 |
