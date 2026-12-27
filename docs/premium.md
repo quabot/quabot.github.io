@@ -58,6 +58,7 @@ Premium is **per server** and costs **$1.99 per month**; prices can differ per r
 | Response length | 500 characters | 2,000 characters |
 | Only reply in chosen channels | ❌ | ✅ |
 | **Other** | | |
+| No "Add QuaBot" button under ranks, leaderboards and giveaways | Can be turned off | ✅ |
 | Early access to new features | ❌ | ✅ |
 
 ## Frequently asked questions

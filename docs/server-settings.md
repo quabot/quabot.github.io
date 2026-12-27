@@ -18,6 +18,7 @@ The **Server** pages on the dashboard control QuaBot for your whole server, acro
 - **Staff Roles**: roles that get staff access in every module. Administrator and Manage Server always count as staff. See [Staff roles](./permissions.md#staff-roles).
 - **Allowed & Blocked Roles**: limit which members can use QuaBot.
 - **Allowed & Blocked Channels**: limit where QuaBot's commands can be used.
+- **Add QuaBot button**: a small button under ranks, leaderboards and giveaway winners, so members can add QuaBot to their own server. On by default. Servers with [Premium](./premium.md) never have it.
 
 Staff always skip the allowed and blocked roles and channels.
 
