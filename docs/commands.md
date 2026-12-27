@@ -36,6 +36,7 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/antinuke status` | See if Antinuke works, and what is missing. |
 | `/backup create [name]` | Make a server backup now. Premium. |
 | `/backup delete <backup>` | Delete a backup. Premium. |
+| `/backup info <backup>` | See what is in a backup, and what changed since. |
 | `/backup list` | See the backups of this server. |
 | `/backup restore <backup>` | See what changed since a backup, and pick what comes back. Premium. |
 | `/ban <user> [reason] [duration] [delete_messages]` | Ban a user, also works for users that are not in the server. |

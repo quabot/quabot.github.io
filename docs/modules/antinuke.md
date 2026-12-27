@@ -115,6 +115,7 @@ After QuaBot leaves your server, backups are kept for 30 days.
 | `/antinuke check <member>` | See how close someone is to a limit, and what QuaBot could take away. |
 | `/antinuke history` | See who was stopped lately. |
 | `/backup list` | See the backups of your server. |
+| `/backup info <backup>` | See the channels, roles and settings in a backup, and what changed since. |
 | `/backup create [name]` | Make a backup now. Premium. |
 | `/backup restore <backup>` | See what changed since a backup, and pick what comes back. Premium. |
 | `/backup delete <backup>` | Delete a backup. Premium. |
