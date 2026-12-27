@@ -20,7 +20,8 @@ The invite link asks for **Administrator** plus the permissions below. Administr
 | Manage Channels | Tickets, lockdown, raid protection, statistic channels, temp channels, `/channel`, `/slowmode` |
 | Manage Server | Seeing which invite someone joined with, for the [Invite Tracker](./modules/invite-tracker.md) and invite statistics, and pausing invites during a [raid](./modules/raid-protection.md) |
 | Kick Members, Ban Members, Moderate Members | Kicks, bans and mutes (timeouts) from moderation, auto moderation and join guards |
-| View Audit Log | Showing who did something in [Logs](./modules/logs.md), and [cases for actions in Discord](./modules/moderation.md#actions-in-discord) |
+| View Audit Log | Showing who did something in [Logs](./modules/logs.md), and [cases for actions in Discord](./modules/moderation.md#actions-in-discord), and who deletes too much for [Antinuke](./modules/antinuke.md) |
+| Manage Webhooks | Deleting webhooks that spam or were made during a nuke, with [Antinuke](./modules/antinuke.md) |
 | Manage Threads, Create Public/Private Threads, Send Messages in Threads | Ticket staff threads, suggestion threads, application threads |
 | Manage Nicknames, Change Nickname | QuaBot's nickname in your server |
 | Connect, Move Members | [Temporary Voice Channels](./modules/temp-voice.md), the `/voice` commands |

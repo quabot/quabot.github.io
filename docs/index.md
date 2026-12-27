@@ -19,7 +19,7 @@ This wiki explains every module, what each setting does and how to fix common pr
 
 | Area | Modules |
 | --- | --- |
-| Moderation | [Moderation](./modules/moderation.md), [Auto Moderation](./modules/automod.md), [Appeals](./modules/appeals.md), [Reports](./modules/reports.md), [Logs](./modules/logs.md), [Raid Protection](./modules/raid-protection.md), [Lockdown](./modules/lockdown.md), [Auto Clean](./modules/auto-clean.md) |
+| Moderation | [Moderation](./modules/moderation.md), [Auto Moderation](./modules/automod.md), [Appeals](./modules/appeals.md), [Reports](./modules/reports.md), [Logs](./modules/logs.md), [Raid Protection](./modules/raid-protection.md), [Antinuke and server backups](./modules/antinuke.md), [Lockdown](./modules/lockdown.md), [Auto Clean](./modules/auto-clean.md) |
 | Security | [Verification](./modules/verification.md), [Statistic Channels](./modules/statistic-channels.md) |
 | Management | [Tickets](./modules/tickets.md), [Applications](./modules/applications.md), [Message Sender](./embed-builder.md) |
 | Community | [Welcome & Goodbye](./modules/welcome.md), [Auto Roles](./modules/auto-role.md), [Reaction Roles](./modules/reaction-roles.md), [Role Links](./modules/role-links.md), [Channels](./modules/channels.md), [Temporary Voice Channels](./modules/temp-voice.md), [Starboard](./modules/starboard.md), [Giveaways](./modules/giveaways.md) |
