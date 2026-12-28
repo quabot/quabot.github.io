@@ -41,7 +41,7 @@ The answer can ping the member, and the members and roles you put in it yourself
 - **React with** up to 5 emojis.
 - **Give roles** or **remove roles**. QuaBot's role has to be above them. Anyone who can use the trigger gets these roles, so don't use it for staff roles.
 - **Cooldown** per member, per channel or for the whole server.
-- **Chance**: with 25%, about 1 in 4 messages gets an answer.
+- **How often it answers**: every time, or only sometimes. With "Sometimes", about 1 in 4 messages gets an answer. Nice for jokes.
 - **Delete the answer** after a while.
 - **Channels and roles** for this responder.
 
