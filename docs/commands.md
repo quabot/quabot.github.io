@@ -97,6 +97,18 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/voice move-all <from> <to>` | Move everyone from one voice channel to another. |
 | `/voice move-here <to>` | Move everyone in your current voice channel to another voice channel. |
 
+## Auto Responder
+
+You need the Manage Server permission. See [Auto Responder](./modules/auto-responder.md).
+
+| Command | Description |
+| --- | --- |
+| `/autoresponder add <trigger> <reply> [match] [send-as]` | Add a responder. |
+| `/autoresponder list` | See all responders and how often they were used. |
+| `/autoresponder test <message>` | See which responders answer a message in this channel. |
+| `/autoresponder toggle <responder>` | Turn a responder on or off. |
+| `/autoresponder remove <responder>` | Remove a responder. |
+
 ## Temporary Voice Channels
 
 For the voice channel you're in. See [Temporary Voice Channels](./modules/temp-voice.md).

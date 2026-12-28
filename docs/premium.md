@@ -41,6 +41,7 @@ Premium is **per server** and costs **$1.99 per month**; prices can differ per r
 | File uploads and answer checks in applications | ❌ | ✅ |
 | See who voted on [suggestions](./modules/suggestion.md) | ❌ | ✅ |
 | [Starboards](./modules/starboard.md) | 2 | 25 |
+| [Auto responders](./modules/auto-responder.md) | 10 | 50 |
 | **Roles and channels** | | |
 | Temporary [reaction roles](./modules/reaction-roles.md) | ❌ | ✅ |
 | Buttons per reaction role message | 5 | 25 |
