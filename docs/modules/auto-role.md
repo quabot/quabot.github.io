@@ -23,4 +23,4 @@ Give roles to members who wear your **server tag** (the tag shown next to their 
 
 ## Sticky roles
 
-Restore roles when a member rejoins. Pick the **roles to stick**: members who leave with one of these roles get it back when they return. Useful for mute or "verified" roles.
+Restore roles when a member rejoins. Pick the **roles to stick**: members who leave with one of these roles get it back when they return. Pick none to give back every role they had. Useful for mute or "verified" roles.

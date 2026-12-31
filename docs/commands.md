@@ -80,7 +80,7 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 | `/channel rename <name> [channel]` | Rename a channel. |
 | `/channel topic [topic] [channel]` | Set or clear the channel topic. |
 | `/role add <user> <role>` | Add a role to a user. |
-| `/role all <role> <action>` | Give all users a role. |
+| `/role all <role> <action>` | Give a role to all members, or remove it from them. |
 | `/role color <role> [color]` | Set the color of a role. Leave the color empty to pick one. |
 | `/role create <name> [mentionable] [color]` | Create a role. |
 | `/role list` | List all roles in the server. |
@@ -187,10 +187,10 @@ For the voice channel you're in. See [Temporary Voice Channels](./modules/temp-v
 | Command | Description |
 | --- | --- |
 | `/giveaway create` | Create a giveaway. |
-| `/giveaway delete <giveaway_id>` | Delete a giveaway |
+| `/giveaway delete <giveaway_id>` | Delete a giveaway. |
 | `/giveaway edit <giveaway_id>` | Edit a giveaway. |
 | `/giveaway end <giveaway_id>` | End a giveaway. |
-| `/giveaway list` | List all active giveaways in the server. |
+| `/giveaway list` | List all giveaways in the server. |
 | `/giveaway reroll <giveaway_id>` | Reroll a giveaway. |
 
 ## Levels
@@ -201,7 +201,7 @@ For the voice channel you're in. See [Temporary Voice Channels](./modules/temp-v
 | `/level configure` | Easily configure and set up levels using our dashboard. |
 | `/level reset <user>` | Reset a user's level progress. (Staff Only) |
 | `/level set <user> <xp>` | Set a user's level progress. (Staff Only) |
-| `/rank [user]` | View your XP & level progress. |
+| `/rank [user]` | View your or another member's XP & level progress. |
 
 ## Invite Tracker
 
@@ -293,4 +293,4 @@ For the voice channel you're in. See [Temporary Voice Channels](./modules/temp-v
 | **Report User** | Right-click a user → Apps → Report User |
 | **Report to QuaBot** | Right-click a message → Apps → Report to QuaBot |
 
-_144 commands. Generated from the bot's command list._
+_194 commands. Generated from the bot's command list._
