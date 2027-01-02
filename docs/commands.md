@@ -16,6 +16,7 @@ Quick setup from Discord: each command turns a module on with the essentials. Ne
 
 | Command | Description |
 | --- | --- |
+| `/setup quick` | Set up welcome messages, logs, suggestions, staff and levels in one form. |
 | `/setup dashboard` | Links to the dashboard, wiki and support server. |
 | `/setup welcome <channel> [leave] [dm]` | Send a message when members join (and leave). |
 | `/setup levels [channel]` | Turn on levels and level-up messages. |

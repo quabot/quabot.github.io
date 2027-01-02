@@ -1,6 +1,6 @@
 # Giveaways
 
-Host giveaways with requirements, bonus entries, multiple winners and rerolls.
+Host giveaways with requirements, bonus entries, multiple winners and rerolls. Giveaways are on by default, so `/giveaway create` works right away.
 
 ## Creating a giveaway
 

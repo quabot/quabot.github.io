@@ -10,7 +10,7 @@ This wiki explains every module, what each setting does and how to fix common pr
 
 ## Start here
 
-- **New to QuaBot?** Follow [Getting started](./getting-started.md) to invite the bot and set up your first modules.
+- **New to QuaBot?** Follow [Getting started](./getting-started.md) to invite the bot and get the basics going with the quick setup.
 - **Something not working?** Check [Permissions](./permissions.md) and [Common issues](./common_issues.md). Most problems come down to a missing permission or QuaBot's role being too low.
 - **Looking for a command?** See the [full command list](./commands.md).
 - **Want more?** See what [Premium](./premium.md) adds.
