@@ -14,9 +14,9 @@ The invite link asks for **Administrator** plus the permissions below. Administr
 | --- | --- |
 | View Channels, Read Message History | Seeing messages for logs, auto moderation, levels, counting and the channel rules |
 | Send Messages, Embed Links, Attach Files | Replies, logs, welcome cards, panels and transcripts |
-| Manage Messages | Deleting messages: auto moderation, `/purge`, auto clean, channel rules, proof messages |
+| Manage Messages | Deleting messages: auto moderation, `/purge`, auto clean, channel rules, auto responder, proof messages |
 | Add Reactions, Use External Emojis | Reaction roles, auto reactions, starboard, counting, suggestions |
-| Manage Roles | Giving and removing roles: auto roles, reaction roles, level and invite rewards, role links, verification, mute role, and who can join temp channels |
+| Manage Roles | Giving and removing roles: auto roles, reaction roles, auto responder, level and invite rewards, role links, verification, mute role, and who can join temp channels |
 | Manage Channels | Tickets, lockdown, raid protection, statistic channels, temp channels, `/channel`, `/slowmode` |
 | Manage Server | Seeing which invite someone joined with, for the [Invite Tracker](./modules/invite-tracker.md) and invite statistics, and pausing invites during a [raid](./modules/raid-protection.md) |
 | Kick Members, Ban Members, Moderate Members | Kicks, bans and mutes (timeouts) from moderation, auto moderation and join guards |
